@@ -1,0 +1,28 @@
+Model,Prompt,Response,Timestamp
+ChatGPT,wht is ai,"Error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}",2026-02-05 10:58:34
+Gemini,wht is ai,"AI stands for **Artificial Intelligence**.
+
+In simple terms, **AI is about making computers or machines ""smart"" – able to think, learn, and solve problems in ways that usually require human intelligence.**
+
+Here's a breakdown of what that means:
+
+1.  **Learning:** AI systems can learn from data and experience, much like humans do. For example, by analyzing millions of images, an AI can learn to recognize cats.
+2.  **Reasoning:** They can use logic and rules to make decisions or draw conclusions.
+3.  **Problem-Solving:** AI can be used to find solutions to complex problems, from playing chess to optimizing delivery routes.
+4.  **Understanding:** Some AI can understand human language (like voice assistants) or interpret visual information (like facial recognition).
+5.  **Perceiving:** AI can process sensory input, such as sound, images, or even touch, through sensors.
+
+**Think of it as creating systems that can mimic and even exceed human cognitive abilities for specific tasks.**
+
+**Common Examples of AI in your daily life:**
+
+*   **Voice Assistants:** Siri, Alexa, Google Assistant
+*   **Recommendation Systems:** What Netflix suggests you watch, or what Amazon recommends you buy.
+*   **Spam Filters:** Detecting and blocking unwanted emails.
+*   **Facial Recognition:** Unlocking your phone with your face.
+*   **Self-Driving Cars:** Vehicles that can navigate without human input.
+*   **Chatbots:** Customer service bots you interact with online (like me!).
+*   **Medical Diagnosis:** AI helping doctors identify diseases.
+
+There are different types of AI, but most of what we encounter today is called **Narrow AI** or **Weak AI**, meaning it's excellent at specific tasks (like playing chess or identifying faces) but doesn't have general human-like intelligence across all domains.",2026-02-05 10:58:34
+LLaMA,wht is ai, HF_API_KEY not found,2026-02-05 10:58:34
